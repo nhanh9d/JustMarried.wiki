@@ -1,4 +1,6 @@
 # Hướng dẫn sử dụng Git và Tortoise Git
+## Tài liệu
+- [https://rogerdudler.github.io/git-guide/index.vi.html](https://rogerdudler.github.io/git-guide/index.vi.html)
 ## Cài đặt
 - Link cài Git: [https://git-scm.com/download/win](https://git-scm.com/download/win)
 - Link cài Tortoise Git: [https://tortoisegit.org/download/](https://tortoisegit.org/download/)
