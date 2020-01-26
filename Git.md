@@ -24,7 +24,33 @@
 - Mở folder repository ở máy bạn (là folder mà có file ẩn .git)
 - Cách 1:
   - Chuột phải và chọn git bash
-  - Gõ vào cmd git pull
+  - Gõ 'git pull'
 - Cách 2:
   - Chuột phải -> chọn TortoiseGit -> chọn Pull...
   - Nhấn Ok 
+## Push Repository
+- Lưu ý: 
+  - Ở phía dưới có chỗ nào mình dùng #abc thì có nghĩa là thay đổi nội dung vào đây, còn không thì để nguyên
+  - Ví dụ #message -> first commit
+- Cần phải pull repository về trước
+- Nếu có conflict giữa file ở máy local của bạn và file trên server thì phải giải quyết (Resolve) và sát nhập 2 file (Merge) (Phần giải quyết conflict mình sẽ nói kĩ ở dưới)
+- Sau khi resolve xong hoặc không có file conflict thì bắt đầu commit:
+- Cách 1:
+  - Chuột phải ở folder repository và chọn Git Bash
+  - Gõ 'git add #File' với #File là tên của file mà bạn thay đổi code của file này
+  - Nếu thêm nhiều file và thêm hết thì có thể gõ 'git add *' với * là toàn bộ các file bạn thay đổi trong repository
+  - Sau khi add các file bạn cần đẩy lên repository local thì bạn commit: 'git commit -m "#message"' với -m là message của commit (message là bắt buộc phải có khi commit) và #message là nội dung của message này.
+  - Khi commit thành công trên máy local thì bạn mới bắt đầu tiến hành đẩy file thay đổi lên máy server: 'git push origin master' với master mặc định là tên nhánh chính (Sau này khi phân chia nhánh ra mình sẽ giải thích sau)
+  - Nếu như bạn chưa config trên máy bạn tài khoản đăng nhập sẵn vào GitHub thì họ sẽ yêu cầu bạn phải đăng nhập trước
+  - ![](https://user-images.githubusercontent.com/41713343/73130114-94f05480-4024-11ea-8642-9a543b6df240.png)
+  - Và dưới đây là ảnh commit thành công:
+  - ![](https://user-images.githubusercontent.com/41713343/73130124-d8e35980-4024-11ea-8e14-ef101e6c2370.png)
+- Cách 2:
+  - Chuột phải và chọn Git Commit -> "master"...
+  - Chọn các file bạn muốn commit vào repository ở local và thêm message
+  - Nhấn Commit
+  - ![](https://user-images.githubusercontent.com/41713343/73130162-a7b75900-4025-11ea-8c46-d042ad5f575a.png)
+  - Nhấn Push... để đẩy lên repository ở server
+  - Hiện tại chỉ cần nhấn ok là được
+  - ![](https://user-images.githubusercontent.com/41713343/73130177-e6e5aa00-4025-11ea-96a0-faae3d4a07a4.png)
+  - Và ảnh trên là khi bạn đã đẩy lên được repository trên server thành công
