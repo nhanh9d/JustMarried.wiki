@@ -28,4 +28,3 @@
 - Cách 2:
   - Chuột phải -> chọn TortoiseGit -> chọn Pull...
   - Nhấn Ok 
-  - 
