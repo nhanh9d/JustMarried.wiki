@@ -20,3 +20,12 @@
   - Chuột phải và chọn Git Bash Here
   - ![](https://user-images.githubusercontent.com/41713343/72237132-0df6b180-360c-11ea-8540-851c31fb76a2.png)
   - Gõ ' git clone ' và nhấn shift + insert để paste url vào cmd git bash rồi nhấn enter
+## Pull Repository
+- Mở folder repository ở máy bạn (là folder mà có file ẩn .git)
+- Cách 1:
+  - Chuột phải và chọn git bash
+  - Gõ vào cmd git pull
+- Cách 2:
+  - Chuột phải -> chọn TortoiseGit -> chọn Pull...
+  - Nhấn Ok 
+  - 
